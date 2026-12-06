@@ -1,0 +1,4 @@
+torch==2.9.1
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
